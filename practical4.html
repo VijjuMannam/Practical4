@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Campus Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to dashboard</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">K</span>
+      <span class="brand-name">KLU <span>Smart Campus</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link is-current" href="#home">Home</a>
+      <a class="nav-link" href="#events">Events</a>
+      <a class="nav-link" href="#clubs">Clubs</a>
+      <a class="nav-link" href="#services">Services</a>
+    </nav>
+
+    <label class="theme-toggle">
+      <input id="theme-toggle" type="checkbox">
+      <span class="theme-icon theme-moon" aria-hidden="true">☾</span>
+      <span class="theme-icon theme-sun" aria-hidden="true">☀</span>
+      <span class="theme-label">Dark mode</span>
+      <span class="theme-label theme-label-light">Light mode</span>
+    </label>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="welcome" id="home">
+      <div>
+        <p class="eyebrow">TUESDAY · CAMPUS UPDATE</p>
+        <h1>Good morning, <span>Campus.</span></h1>
+        <p class="welcome-copy">Your university day, all in one place.</p>
+      </div>
+      <div class="today-chip">
+        <span class="live-dot"></span> All systems normal
+      </div>
+    </section>
+
+    <section class="dashboard-grid" aria-label="Campus dashboard">
+      <article class="campus-card" id="events">
+        <div class="card-top">
+          <span class="icon-tile icon-blue">▦</span>
+          <span class="card-kicker">WHAT'S ON</span>
+        </div>
+        <h2>Campus Events</h2>
+        <p class="card-copy">Find talks, workshops and activities happening around campus.</p>
+        <div class="card-detail"><span class="detail-number">08</span> events this week</div>
+        <a class="card-link" href="#events">Explore events <span>→</span></a>
+      </article>
+
+      <article class="campus-card" id="clubs">
+        <div class="card-top">
+          <span class="icon-tile icon-violet">✳</span>
+          <span class="card-kicker">FIND YOUR PEOPLE</span>
+        </div>
+        <h2>Student Clubs</h2>
+        <p class="card-copy">Meet students who share your interests and try something new.</p>
+        <div class="card-detail"><span class="detail-number">24</span> active clubs</div>
+        <a class="card-link" href="#clubs">Browse clubs <span>→</span></a>
+      </article>
+
+      <article class="campus-card" id="announcements">
+        <div class="card-top">
+          <span class="icon-tile icon-amber">▤</span>
+          <span class="card-kicker">LATEST UPDATE</span>
+        </div>
+        <h2>Announcements</h2>
+        <p class="card-copy">Stay up to date with notices and important university news.</p>
+        <div class="notice">
+          <span class="status-dot"></span>
+          <span><strong>Library hours updated</strong><small>Today · 9:15 AM</small></span>
+        </div>
+        <a class="card-link"
+           href="https://lms.kluniversity.in/mod/forum/view.php?id=143720">
+          Read announcements <span>→</span>
+        </a>
+      </article>
+
+      <article class="campus-card" id="services">
+        <div class="card-top">
+          <span class="icon-tile icon-green">⌂</span>
+          <span class="card-kicker">HERE TO HELP</span>
+        </div>
+        <h2>Campus Services</h2>
+        <p class="card-copy">Quick access to the support and resources you need.</p>
+        <div class="service-tags">
+          <span>Library</span><span>Transport</span><span>Help desk</span>
+        </div>
+        <a class="card-link" href="#services">View services <span>→</span></a>
+      </article>
+    </section>
+
+    <footer class="site-footer">
+      <span>Smart Campus Dashboard</span>
+      <span>Designed for everyone · Built for campus life</span>
+    </footer>
+  </main>
+</body>
+</html>
